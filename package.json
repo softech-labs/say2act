@@ -1,0 +1,43 @@
+{
+  "name": "say2act",
+  "version": "0.1.0",
+  "description": "Say it, it acts — safely. Turn a sentence into an action for small language models: exact commands, keyword guard with negation (FR/EN), ACTION: id for OpenAI-compatible models, optional meaning search with Ollama. Zero dependencies.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.3"
+  },
+  "keywords": [
+    "llm",
+    "router",
+    "intent",
+    "semantic-router",
+    "ollama",
+    "openai",
+    "tool-calling",
+    "small-models",
+    "french"
+  ],
+  "license": "MIT",
+  "author": "Leonel Maken",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/softech-labs/say2act.git"
+  },
+  "sideEffects": false,
+  "homepage": "https://github.com/softech-labs/say2act#readme",
+  "bugs": {
+    "url": "https://github.com/softech-labs/say2act/issues"
+  }
+}
